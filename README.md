@@ -1,4 +1,4 @@
-# 🛒 Simple Inventory & Financial Reporting System — Laravel 12
+# 🛒 Simple Inventory & Financial Reporting System - Laravel 12
 
 A lightweight Inventory & Financial Reporting System built with **Laravel 12**, supporting product management, sales, payments, journal entries, and reports with clean, clean MVC + Service-based architecture
 
@@ -12,10 +12,7 @@ A lightweight Inventory & Financial Reporting System built with **Laravel 12**, 
 ---
 
 
-## 🔐 Admin Panel Access (Demo)
-
-- 📧 Email: gmzesan7767@gmail.com
-- 🔑 Password: 12345678aA
+Admin login details are not published here. Run `php artisan db:seed` to create the seeded user, or create an account from the register page.
 
 
 ---
@@ -105,13 +102,7 @@ http://127.0.0.1:8000
 
 ---
 
-## 🔐 Default Credentials (if seed data)
-
-| Email                 | Password   |
-| --------------------- | ---------- |
-| gmzesan7767@gmail.com | 12345678aA |
-
-*(Change in Seeder if provided)*
+The database seeder creates a default user for local testing. Set your own email and password in `database/seeders/DatabaseSeeder.php` before seeding, or create an account from the register page.
 
 ---
 
